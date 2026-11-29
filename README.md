@@ -6,11 +6,11 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-11-28
+## Latest — 2026-11-29
 
 ## Security (CVEs)
 
-- **[CVE-2026-137963](https://nvd.nist.gov/vuln/detail/CVE-2026-137963)** `HIGH` — ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static published constant. Unauthenticated attack…
+No notable CVEs today.
 
 ## Releases
 
@@ -31,6 +31,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-11-29](reports/2026-11-29.md)
 - [2026-11-28](reports/2026-11-28.md)
 - [2026-11-27](reports/2026-11-27.md)
 - [2026-11-26](reports/2026-11-26.md)
