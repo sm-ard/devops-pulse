@@ -6,11 +6,12 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-11-29
+## Latest — 2026-11-30
 
 ## Security (CVEs)
 
-No notable CVEs today.
+- **[CVE-2026-137018](https://nvd.nist.gov/vuln/detail/CVE-2026-137018)** `CRITICAL` — Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to base version 0.25.0 and vault version 0.33.0, Enclave OS Mini's verify_oidc_token function in…
+- **[CVE-2026-137021](https://nvd.nist.gov/vuln/detail/CVE-2026-137021)** `HIGH` — Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to enclave-vaults version 0.33.0, Enclave OS Mini's handle_wrap operation accepted the caller-su…
 
 ## Releases
 
@@ -21,16 +22,17 @@ No notable releases today.
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) — _Kubernetes Blog_
 - [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) — _Kubernetes Blog_
 - [From Working Group to SIG Architecture: spotlight on AI Conformance](https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/) — _Kubernetes Blog_
-- [Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters](https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/) — _AWS What's New_
-- [Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/) — _AWS What's New_
-- [Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available) — _AWS What's New_
-- [Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/) — _Google Cloud Blog_
-- [Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium](https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/) — _Google Cloud Blog_
+- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/) — _AWS What's New_
+- [AWS Quick now catches what changes in your work and follows up the way you would (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/) — _AWS What's New_
+- [New features for AWS Quick include Kiro integration and a shared license](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/) — _AWS What's New_
+- [Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents](https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/) — _Google Cloud Blog_
+- [What’s new in AI infrastructure and orchestration in November](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-11-30](reports/2026-11-30.md)
 - [2026-11-29](reports/2026-11-29.md)
 - [2026-11-28](reports/2026-11-28.md)
 - [2026-11-27](reports/2026-11-27.md)
