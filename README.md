@@ -6,38 +6,36 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-02
+## Latest — 2026-12-03
 
 ## Security (CVEs)
 
-- **[CVE-2026-135130](https://nvd.nist.gov/vuln/detail/CVE-2026-135130)** `HIGH` — Insufficiently protected credentials in the apoc.ml.* procedures in Neo4j APOC Extended before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these pro…
-- **[CVE-2026-128061](https://nvd.nist.gov/vuln/detail/CVE-2026-128061)** `HIGH` — When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of…
-- **[CVE-2026-137931](https://nvd.nist.gov/vuln/detail/CVE-2026-137931)** `HIGH` — Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an actor to execute arbitrary code on a developer's workstation without a new consen…
-- **[CVE-2026-137932](https://nvd.nist.gov/vuln/detail/CVE-2026-137932)** `HIGH` — Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might allow an actor to execute arbitrary code on a developer's workstation without a new…
-- **[CVE-2026-137933](https://nvd.nist.gov/vuln/detail/CVE-2026-137933)** `HIGH` — Improper neutralization of special elements used in an OS command in the code review tool in Language Servers for AWS before 1.81.0 might allow context-dependent actors to execute arbitrary commands …
-- **[CVE-2026-137935](https://nvd.nist.gov/vuln/detail/CVE-2026-137935)** `HIGH` — Improper link resolution in the workspace boundary check in Language Servers for AWS 1.69.0 through 1.73.0 might allow context-dependent threat actors to create files outside the workspace trust boun…
-- **[CVE-2026-139820](https://nvd.nist.gov/vuln/detail/CVE-2026-139820)** `HIGH` — Relative path traversal in the foreign table file name validation in the AWS postgresql-logfdw (log_fdw) extension before version 1.5 allows an authenticated non-superuser user who has been granted l…
-- **[CVE-2026-114586](https://nvd.nist.gov/vuln/detail/CVE-2026-114586)** `HIGH` — Three memory-safety flaws in illumos STREAMS processing allow a local user to read and modify kernel heap memory and gain root privileges. First, the timod module in usr/src/uts/common/io/timod.c doe…
+- **[CVE-2026-142136](https://nvd.nist.gov/vuln/detail/CVE-2026-142136)** `HIGH` — A flaw was found in the Keycloak Operator, which is used to manage Keycloak instances on Kubernetes and OpenShift. The issue occurs because the documentation and default behavior encourage users to i…
+- **[CVE-2026-76099](https://nvd.nist.gov/vuln/detail/CVE-2026-76099)** `CRITICAL` — MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no auth…
+- **[CVE-2026-142134](https://nvd.nist.gov/vuln/detail/CVE-2026-142134)** `HIGH` — Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to …
 
 ## Releases
 
-No notable releases today.
+- **Istio** [`1.32.1`](https://github.com/istio/istio/releases/tag/1.32.1)
+- **Terraform** [`v1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3)
+- **containerd** [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3)
 
 ## News
 
+- [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) — _Kubernetes Blog_
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) — _Kubernetes Blog_
 - [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) — _Kubernetes Blog_
-- [From Working Group to SIG Architecture: spotlight on AI Conformance](https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/) — _Kubernetes Blog_
-- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/) — _AWS What's New_
-- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/) — _AWS What's New_
-- [Introducing AWS Continuum for software supply chain (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/) — _AWS What's New_
-- [Google Cloud Next 2027 registration is officially open](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/) — _Google Cloud Blog_
-- [Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/) — _Google Cloud Blog_
+- [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) — _AWS What's New_
+- [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/) — _AWS What's New_
+- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/) — _AWS What's New_
+- [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/) — _Google Cloud Blog_
+- [How Google Cloud uses AI to diagnose and repair data center hardware faster](https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-03](reports/2026-12-03.md)
 - [2026-12-02](reports/2026-12-02.md)
 - [2026-11-30](reports/2026-11-30.md)
 - [2026-11-29](reports/2026-11-29.md)
