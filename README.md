@@ -6,35 +6,49 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-03
+## Latest — 2026-12-04
 
 ## Security (CVEs)
 
-- **[CVE-2026-142136](https://nvd.nist.gov/vuln/detail/CVE-2026-142136)** `HIGH` — A flaw was found in the Keycloak Operator, which is used to manage Keycloak instances on Kubernetes and OpenShift. The issue occurs because the documentation and default behavior encourage users to i…
-- **[CVE-2026-76099](https://nvd.nist.gov/vuln/detail/CVE-2026-76099)** `CRITICAL` — MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no auth…
-- **[CVE-2026-142134](https://nvd.nist.gov/vuln/detail/CVE-2026-142134)** `HIGH` — Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to …
+- **[CVE-2026-143165](https://nvd.nist.gov/vuln/detail/CVE-2026-143165)** `HIGH` — In the Linux kernel, the following vulnerability has been resolved:
+
+net: dst_metadata: fix memcmp overread in skb_metadata_dst_cmp
+
+Commit 3fcece12bc1b6 ("net: store port/representator id in
+metadat…
+- **[CVE-2026-130612](https://nvd.nist.gov/vuln/detail/CVE-2026-130612)** `HIGH` — Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') and Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injec…
+- **[CVE-2026-143973](https://nvd.nist.gov/vuln/detail/CVE-2026-143973)** `HIGH` — HireZoot before 4.2.1 contains a missing authorization vulnerability that exposes applicant resumes because resume attachments inherit published status from awsm_job_application posts. Subscriber-lev…
+- **[CVE-2026-106473](https://nvd.nist.gov/vuln/detail/CVE-2026-106473)** `HIGH` — A user with query access to an Azure Data Explorer data source can override its cluster URL in a query or resource request, making the plugin send the request and the data source's Azure access token…
+- **[CVE-2026-106476](https://nvd.nist.gov/vuln/detail/CVE-2026-106476)** `HIGH` — A user with query access to an Amazon Managed Service for Prometheus data source can use its resource proxy to call arbitrary paths on the Prometheus endpoint with requests signed by the data source'…
+- **[CVE-2026-106477](https://nvd.nist.gov/vuln/detail/CVE-2026-106477)** `HIGH` — A user with query access to an Azure Monitor Managed Service for Prometheus data source can use its resource proxy to call arbitrary paths on the Prometheus endpoint with the data source's Azure cred…
+- **[CVE-2026-144267](https://nvd.nist.gov/vuln/detail/CVE-2026-144267)** `HIGH` — Volmarg Personal Management System 2.0.0 through 3.0.0 contains a hardcoded AES-256 key in config/packages/config/encryption.yaml that encrypts all Passwords module entries. Attackers who obtain the …
+- **[CVE-2026-138002](https://nvd.nist.gov/vuln/detail/CVE-2026-138002)** `HIGH` — Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root proc…
+- **[CVE-2026-133300](https://nvd.nist.gov/vuln/detail/CVE-2026-133300)** `CRITICAL` — Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.
+- **[CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934)** `CRITICAL` — Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.
+- **[CVE-2026-61706](https://nvd.nist.gov/vuln/detail/CVE-2026-61706)** `HIGH` — Infracost helps see cloud cost estimates for Terraform in pull requests. From version 4.0.0 to before version 4.2.0, there is a GitHub Actions script injection vulnerability in the infracost/actions/…
+- **[CVE-2026-141488](https://nvd.nist.gov/vuln/detail/CVE-2026-141488)** `CRITICAL` — The AIDB MCP endpoint (edb-endpoints) in AIDB 7.7.0 through 7.8.0 authenticates HTTP Basic credentials by opening a Postgres connection with them, always from the database host over the local Unix so…
+- **[CVE-2026-144665](https://nvd.nist.gov/vuln/detail/CVE-2026-144665)** `HIGH` — Supabase Studio before commit 0433eeb5f5cc (supabase/studio Docker image before 2026.06.01-sha-a4334a2) contains an SQL injection vulnerability in filterLiteral() in packages/pg-meta/src/query/Query.…
 
 ## Releases
 
-- **Istio** [`1.32.1`](https://github.com/istio/istio/releases/tag/1.32.1)
-- **Terraform** [`v1.17.3`](https://github.com/hashicorp/terraform/releases/tag/v1.17.3)
-- **containerd** [`v2.4.3`](https://github.com/containerd/containerd/releases/tag/v2.4.3)
+No notable releases today.
 
 ## News
 
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) — _Kubernetes Blog_
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) — _Kubernetes Blog_
 - [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) — _Kubernetes Blog_
+- [AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/) — _AWS What's New_
 - [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) — _AWS What's New_
 - [Announcing database branching for Amazon Aurora PostgreSQL (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/) — _AWS What's New_
-- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/) — _AWS What's New_
-- [Built for enterprise reliability: Inside Google's self-healing global network for the AI era](https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/) — _Google Cloud Blog_
-- [How Google Cloud uses AI to diagnose and repair data center hardware faster](https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/) — _Google Cloud Blog_
+- [Moving to post-quantum cryptography: How enterprises can prepare now](https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/) — _Google Cloud Blog_
+- [How state health agencies can tackle complex workflows with Gemini](https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-04](reports/2026-12-04.md)
 - [2026-12-03](reports/2026-12-03.md)
 - [2026-12-02](reports/2026-12-02.md)
 - [2026-11-30](reports/2026-11-30.md)
