@@ -6,20 +6,20 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-06
+## Latest — 2026-12-07
 
 ## Security (CVEs)
 
-- **[CVE-2026-145578](https://nvd.nist.gov/vuln/detail/CVE-2026-145578)** `HIGH` — Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the self-upda…
-- **[CVE-2026-145584](https://nvd.nist.gov/vuln/detail/CVE-2026-145584)** `HIGH` — Crawl4AI before 0.9.6 contains a denial of service vulnerability that allows authenticated API clients to stall the Docker server by setting fetch_ssl_certificate in crawl requests. SSLCertificate.fr…
-- **[CVE-2026-145585](https://nvd.nist.gov/vuln/detail/CVE-2026-145585)** `HIGH` — Crawl4AI before 0.9.6 contains a denial of service vulnerability in the Docker API server's BodySizeLimitMiddleware, which only enforces limits.max_body_bytes against the Content-Length header. Authe…
-- **[CVE-2026-145588](https://nvd.nist.gov/vuln/detail/CVE-2026-145588)** `HIGH` — Crawl4AI Docker server before 0.9.6 contains a memory exhaustion vulnerability that allows authenticated API clients to crash workers by passing unchecked DefaultMarkdownGenerator options to html2tex…
-- **[CVE-2026-145589](https://nvd.nist.gov/vuln/detail/CVE-2026-145589)** `HIGH` — Crawl4AI before 0.9.6 declares a brotli>=1.1.0 dependency that permits, and its Docker image ships, brotli versions affected by CVE-2026-111497, an out-of-bounds write in the Brotli decoder. A malici…
-- **[CVE-2026-145671](https://nvd.nist.gov/vuln/detail/CVE-2026-145671)** `HIGH` — BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authen…
+- **[CVE-2026-145821](https://nvd.nist.gov/vuln/detail/CVE-2026-145821)** `HIGH` — Sim before 0.9.65 contains a path traversal vulnerability that allows unauthenticated attackers to read private Azure Blob files by abusing the public key prefix check in the file serve route. Attack…
+- **[CVE-2026-145829](https://nvd.nist.gov/vuln/detail/CVE-2026-145829)** `CRITICAL` — Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds evidence to the TLS public key but not the handshake. Attackers who extract an enclave's T…
+- **[CVE-2026-142121](https://nvd.nist.gov/vuln/detail/CVE-2026-142121)** `HIGH` — ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice service account to execute service-management commands with excessive passwordless sudo privileges. A local attac…
+- **[CVE-2026-133539](https://nvd.nist.gov/vuln/detail/CVE-2026-133539)** `CRITICAL` — Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306). An unauthenticated remote a…
+- **[CVE-2026-133540](https://nvd.nist.gov/vuln/detail/CVE-2026-133540)** `HIGH` — Mogh Tech's Komodo v2.3.4 and earlier versions do not properly escape four user-supplied Deployment settings before placing them into a shell command that starts a container (CWE-78). The settings ar…
+- **[CVE-2026-133541](https://nvd.nist.gov/vuln/detail/CVE-2026-133541)** `HIGH` — Mogh Tech's Komodo v2.3.4 and earlier versions do not properly validate the branch name passed to git when cloning a Repo, Stack, or Build (CWE-88). A user who can set a malicious branch and execute …
 
 ## Releases
 
-No notable releases today.
+- **Helm** [`v4.3.3`](https://github.com/helm/helm/releases/tag/v4.3.3)
 
 ## News
 
@@ -29,13 +29,14 @@ No notable releases today.
 - [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/) — _AWS What's New_
 - [GLM 5.4 by Z.ai is now generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/) — _AWS What's New_
 - [AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/) — _AWS What's New_
+- [Automating CI/CD and AgentOps for BigQuery data agents](https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/) — _Google Cloud Blog_
 - [What’s new with Google Cloud](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/) — _Google Cloud Blog_
-- [Add a knowledge and context layer to Gemini with the Neo4j Agent](https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-07](reports/2026-12-07.md)
 - [2026-12-06](reports/2026-12-06.md)
 - [2026-12-05](reports/2026-12-05.md)
 - [2026-12-04](reports/2026-12-04.md)
