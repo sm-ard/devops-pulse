@@ -6,12 +6,11 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-12
+## Latest — 2026-12-13
 
 ## Security (CVEs)
 
-- **[CVE-2026-150127](https://nvd.nist.gov/vuln/detail/CVE-2026-150127)** `HIGH` — Missing limit on tracked data fragments in the frame reassembler in AWS s2n-quic before v1.93.0 might allow a remote unauthenticated actor to exhaust memory and CPU on a QUIC endpoint by sending craf…
-- **[CVE-2026-150514](https://nvd.nist.gov/vuln/detail/CVE-2026-150514)** `CRITICAL` — Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestric…
+- **[CVE-2026-151034](https://nvd.nist.gov/vuln/detail/CVE-2026-151034)** `HIGH` — FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in drawtext() in libavfilter/avf_showvolume.c that draws vertical channel labels 10 rows per character without checking the frame …
 
 ## Releases
 
@@ -32,6 +31,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-13](reports/2026-12-13.md)
 - [2026-12-12](reports/2026-12-12.md)
 - [2026-12-11](reports/2026-12-11.md)
 - [2026-12-10](reports/2026-12-10.md)
