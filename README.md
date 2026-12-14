@@ -6,11 +6,14 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-13
+## Latest — 2026-12-14
 
 ## Security (CVEs)
 
-- **[CVE-2026-151034](https://nvd.nist.gov/vuln/detail/CVE-2026-151034)** `HIGH` — FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in drawtext() in libavfilter/avf_showvolume.c that draws vertical channel labels 10 rows per character without checking the frame …
+- **[CVE-2026-150272](https://nvd.nist.gov/vuln/detail/CVE-2026-150272)** `HIGH` — Missing authentication for a critical function in the AWS-ApplyChefRecipes document in AWS Systems Manager with Chef Client 11, and with Chef Client 12 before 2026-11-03, might allow a local user to …
+- **[CVE-2026-150126](https://nvd.nist.gov/vuln/detail/CVE-2026-150126)** `CRITICAL` — Authorization bypass through a user-controlled bucket name in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b might allow an authenticated remote user to read and write …
+- **[CVE-2026-150291](https://nvd.nist.gov/vuln/detail/CVE-2026-150291)** `CRITICAL` — Reliance on a user-modifiable identity attribute in a security decision in the Edge CV Portal in AWS Defect Detection Application, on deployments where portal role registry enforcement is not enabled…
+- **[CVE-2026-151909](https://nvd.nist.gov/vuln/detail/CVE-2026-151909)** `HIGH` — BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal. When Docker transpo…
 
 ## Releases
 
@@ -21,16 +24,17 @@ No notable releases today.
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) — _Kubernetes Blog_
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) — _Kubernetes Blog_
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) — _Kubernetes Blog_
-- [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) — _AWS What's New_
-- [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/) — _AWS What's New_
-- [Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/) — _AWS What's New_
-- [Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding](https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/) — _Google Cloud Blog_
-- [Practical steps to harden your cloud against machine-speed account takeover](https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/) — _Google Cloud Blog_
+- [Amazon Cognito launches version 10 of the Identity SDK for JavaScript](https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/) — _AWS What's New_
+- [AWS announces general availability of Policy-Based Routing on AWS Transit Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/) — _AWS What's New_
+- [AWS Network Firewall now detects Agentic Offensive Frameworks](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks) — _AWS What's New_
+- [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) — _Google Cloud Blog_
+- [GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets](https://cloud.google.com/blog/products/networking/gke-granular-nat/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-14](reports/2026-12-14.md)
 - [2026-12-13](reports/2026-12-13.md)
 - [2026-12-12](reports/2026-12-12.md)
 - [2026-12-11](reports/2026-12-11.md)
