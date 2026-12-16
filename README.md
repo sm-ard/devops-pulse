@@ -6,34 +6,46 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-14
+## Latest — 2026-12-16
 
 ## Security (CVEs)
 
-- **[CVE-2026-150272](https://nvd.nist.gov/vuln/detail/CVE-2026-150272)** `HIGH` — Missing authentication for a critical function in the AWS-ApplyChefRecipes document in AWS Systems Manager with Chef Client 11, and with Chef Client 12 before 2026-11-03, might allow a local user to …
-- **[CVE-2026-150126](https://nvd.nist.gov/vuln/detail/CVE-2026-150126)** `CRITICAL` — Authorization bypass through a user-controlled bucket name in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b might allow an authenticated remote user to read and write …
-- **[CVE-2026-150291](https://nvd.nist.gov/vuln/detail/CVE-2026-150291)** `CRITICAL` — Reliance on a user-modifiable identity attribute in a security decision in the Edge CV Portal in AWS Defect Detection Application, on deployments where portal role registry enforcement is not enabled…
-- **[CVE-2026-151909](https://nvd.nist.gov/vuln/detail/CVE-2026-151909)** `HIGH` — BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal. When Docker transpo…
+- **[CVE-2025-33021](https://nvd.nist.gov/vuln/detail/CVE-2025-33021)** `CRITICAL` — An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code execution. Deployments based on Istio are not affected by t…
+- **[CVE-2026-152625](https://nvd.nist.gov/vuln/detail/CVE-2026-152625)** `HIGH` — Pangolin 1.5.0 before 1.27.0 contains a missing authentication vulnerability in the internal API server that allows attackers to retrieve plaintext OIDC client credentials via GET /api/v1/idp/:idpId.…
+- **[CVE-2026-152749](https://nvd.nist.gov/vuln/detail/CVE-2026-152749)** `CRITICAL` — Source review identified potential cross-tenant security-policy manipulation in Security Profiles Operator. Tenant-authored RawSelinuxProfile policy can reach privileged node policy installation with…
+- **[CVE-2026-127241](https://nvd.nist.gov/vuln/detail/CVE-2026-127241)** `HIGH` — SolarWinds Observability Kubernetes collector was affected by an information disclosure vulnerability. A specific pod configuration can receive the collector's API token.
+- **[CVE-2026-150476](https://nvd.nist.gov/vuln/detail/CVE-2026-150476)** `HIGH` — Incorrect authorization exists in the deployment settings management in Loom for AWS before 1.7.3. This might allow an authenticated remote user in a domain administrator group to change settings tha…
+- **[CVE-2026-150478](https://nvd.nist.gov/vuln/detail/CVE-2026-150478)** `HIGH` — Authorization bypass exists in the conversation, log, and trace retrieval in Loom for AWS before 1.8.5. This might allow an authenticated remote user to read another group's agent conversations, runt…
+- **[CVE-2026-150479](https://nvd.nist.gov/vuln/detail/CVE-2026-150479)** `HIGH` — Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain…
+- **[CVE-2026-150480](https://nvd.nist.gov/vuln/detail/CVE-2026-150480)** `HIGH` — Authorization bypass exists in the agent configuration, invocation, and registry handling in Loom for AWS before 1.9.0. This might allow an authenticated remote user to perform actions on another res…
+- **[CVE-2026-150482](https://nvd.nist.gov/vuln/detail/CVE-2026-150482)** `HIGH` — Authorization bypass exists in the resource group assignment and stored secret handling in Loom for AWS before 1.10.1. This might allow an authenticated remote user with group administrator permissio…
+- **[CVE-2026-150484](https://nvd.nist.gov/vuln/detail/CVE-2026-150484)** `HIGH` — Missing authentication exists in the agent invoke WebSocket in Loom for AWS before 1.8.4. This might allow an authenticated remote user to invoke agents in other resource groups, or without invoke pe…
+- **[CVE-2026-127505](https://nvd.nist.gov/vuln/detail/CVE-2026-127505)** `CRITICAL` — Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless  (component: ADBS Docker Image).  Supported versions that are affected are 26.9.4.1-26ai an…
+- **[CVE-2026-142554](https://nvd.nist.gov/vuln/detail/CVE-2026-142554)** `HIGH` — A flaw was found in pulpcore. Azure Domain storage settings for sas_token, connection_string, and token_credential are not marked write-only in the Domain API serializer. A user with permission to vi…
+- **[CVE-2026-151629](https://nvd.nist.gov/vuln/detail/CVE-2026-151629)** `HIGH` — Uncontrolled search path element in the update command in AWS CLI v2 versions 2.36.0 through 2.39.0 on Windows might allow a local actor to execute arbitrary code with the privileges of the user runn…
+- **[CVE-2026-151630](https://nvd.nist.gov/vuln/detail/CVE-2026-151630)** `HIGH` — Improper preservation of permissions in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI before 14.6.0 might allow an authenticated remote user of a migrated application to perform the…
 
 ## Releases
 
-No notable releases today.
+- **Argo CD** [`v3.6.7`](https://github.com/argoproj/argo-cd/releases/tag/v3.6.7)
+- **etcd** [`v3.7.5`](https://github.com/etcd-io/etcd/releases/tag/v3.7.5)
 
 ## News
 
+- [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/) — _Kubernetes Blog_
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) — _Kubernetes Blog_
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) — _Kubernetes Blog_
-- [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) — _Kubernetes Blog_
-- [Amazon Cognito launches version 10 of the Identity SDK for JavaScript](https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/) — _AWS What's New_
-- [AWS announces general availability of Policy-Based Routing on AWS Transit Gateway](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/) — _AWS What's New_
-- [AWS Network Firewall now detects Agentic Offensive Frameworks](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks) — _AWS What's New_
-- [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) — _Google Cloud Blog_
-- [GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets](https://cloud.google.com/blog/products/networking/gke-granular-nat/) — _Google Cloud Blog_
+- [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) — _AWS What's New_
+- [AWS Private CA now supports synchronous issuance and higher request rates](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/) — _AWS What's New_
+- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/) — _AWS What's New_
+- [Is your website AI-crawler ready? How to optimize content so bots can read it](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/) — _Google Cloud Blog_
+- [Introducing source-based NAT rules: Deterministic egress on one managed gateway](https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-16](reports/2026-12-16.md)
 - [2026-12-14](reports/2026-12-14.md)
 - [2026-12-13](reports/2026-12-13.md)
 - [2026-12-12](reports/2026-12-12.md)
