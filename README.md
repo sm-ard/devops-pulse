@@ -10,9 +10,6 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ## Security (CVEs)
 
-- **[CVE-2025-33021](https://nvd.nist.gov/vuln/detail/CVE-2025-33021)** `CRITICAL` — An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code execution. Deployments based on Istio are not affected by t…
-- **[CVE-2026-152625](https://nvd.nist.gov/vuln/detail/CVE-2026-152625)** `HIGH` — Pangolin 1.5.0 before 1.27.0 contains a missing authentication vulnerability in the internal API server that allows attackers to retrieve plaintext OIDC client credentials via GET /api/v1/idp/:idpId.…
-- **[CVE-2026-152749](https://nvd.nist.gov/vuln/detail/CVE-2026-152749)** `CRITICAL` — Source review identified potential cross-tenant security-policy manipulation in Security Profiles Operator. Tenant-authored RawSelinuxProfile policy can reach privileged node policy installation with…
 - **[CVE-2026-127241](https://nvd.nist.gov/vuln/detail/CVE-2026-127241)** `HIGH` — SolarWinds Observability Kubernetes collector was affected by an information disclosure vulnerability. A specific pod configuration can receive the collector's API token.
 - **[CVE-2026-150476](https://nvd.nist.gov/vuln/detail/CVE-2026-150476)** `HIGH` — Incorrect authorization exists in the deployment settings management in Loom for AWS before 1.7.3. This might allow an authenticated remote user in a domain administrator group to change settings tha…
 - **[CVE-2026-150478](https://nvd.nist.gov/vuln/detail/CVE-2026-150478)** `HIGH` — Authorization bypass exists in the conversation, log, and trace retrieval in Loom for AWS before 1.8.5. This might allow an authenticated remote user to read another group's agent conversations, runt…
@@ -24,6 +21,8 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 - **[CVE-2026-142554](https://nvd.nist.gov/vuln/detail/CVE-2026-142554)** `HIGH` — A flaw was found in pulpcore. Azure Domain storage settings for sas_token, connection_string, and token_credential are not marked write-only in the Domain API serializer. A user with permission to vi…
 - **[CVE-2026-151629](https://nvd.nist.gov/vuln/detail/CVE-2026-151629)** `HIGH` — Uncontrolled search path element in the update command in AWS CLI v2 versions 2.36.0 through 2.39.0 on Windows might allow a local actor to execute arbitrary code with the privileges of the user runn…
 - **[CVE-2026-151630](https://nvd.nist.gov/vuln/detail/CVE-2026-151630)** `HIGH` — Improper preservation of permissions in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI before 14.6.0 might allow an authenticated remote user of a migrated application to perform the…
+- **[CVE-2026-135892](https://nvd.nist.gov/vuln/detail/CVE-2026-135892)** `HIGH` — Missing authorization in M-Files Server before versions 26.12.18044.8, 26.8 LTS SR2, 26.2 LTS SR3, 25.8 LTS SR6 allows an authenticated vault user to obtain sensitive vault configuration data.
+- **[CVE-2026-122035](https://nvd.nist.gov/vuln/detail/CVE-2026-122035)** `HIGH` — Incorrect authorization in Kong Mesh on Kubernetes allows a user who can create a policy in one namespace to apply it to workloads in another namespace in the same zone without access to that namespa…
 
 ## Releases
 
@@ -38,8 +37,8 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 - [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) — _AWS What's New_
 - [AWS Private CA now supports synchronous issuance and higher request rates](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/) — _AWS What's New_
 - [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/) — _AWS What's New_
-- [Is your website AI-crawler ready? How to optimize content so bots can read it](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/) — _Google Cloud Blog_
-- [Introducing source-based NAT rules: Deterministic egress on one managed gateway](https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/) — _Google Cloud Blog_
+- [Accelerating research and scientific discovery in the agentic era](https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/) — _Google Cloud Blog_
+- [Advancing sovereign hyperscaler innovation in Germany](https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/) — _Google Cloud Blog_
 
 ---
 
