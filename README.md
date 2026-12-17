@@ -6,44 +6,39 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-16
+## Latest — 2026-12-17
 
 ## Security (CVEs)
 
-- **[CVE-2026-127241](https://nvd.nist.gov/vuln/detail/CVE-2026-127241)** `HIGH` — SolarWinds Observability Kubernetes collector was affected by an information disclosure vulnerability. A specific pod configuration can receive the collector's API token.
-- **[CVE-2026-150476](https://nvd.nist.gov/vuln/detail/CVE-2026-150476)** `HIGH` — Incorrect authorization exists in the deployment settings management in Loom for AWS before 1.7.3. This might allow an authenticated remote user in a domain administrator group to change settings tha…
-- **[CVE-2026-150478](https://nvd.nist.gov/vuln/detail/CVE-2026-150478)** `HIGH` — Authorization bypass exists in the conversation, log, and trace retrieval in Loom for AWS before 1.8.5. This might allow an authenticated remote user to read another group's agent conversations, runt…
-- **[CVE-2026-150479](https://nvd.nist.gov/vuln/detail/CVE-2026-150479)** `HIGH` — Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain…
-- **[CVE-2026-150480](https://nvd.nist.gov/vuln/detail/CVE-2026-150480)** `HIGH` — Authorization bypass exists in the agent configuration, invocation, and registry handling in Loom for AWS before 1.9.0. This might allow an authenticated remote user to perform actions on another res…
-- **[CVE-2026-150482](https://nvd.nist.gov/vuln/detail/CVE-2026-150482)** `HIGH` — Authorization bypass exists in the resource group assignment and stored secret handling in Loom for AWS before 1.10.1. This might allow an authenticated remote user with group administrator permissio…
-- **[CVE-2026-150484](https://nvd.nist.gov/vuln/detail/CVE-2026-150484)** `HIGH` — Missing authentication exists in the agent invoke WebSocket in Loom for AWS before 1.8.4. This might allow an authenticated remote user to invoke agents in other resource groups, or without invoke pe…
-- **[CVE-2026-127505](https://nvd.nist.gov/vuln/detail/CVE-2026-127505)** `CRITICAL` — Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless  (component: ADBS Docker Image).  Supported versions that are affected are 26.9.4.1-26ai an…
-- **[CVE-2026-142554](https://nvd.nist.gov/vuln/detail/CVE-2026-142554)** `HIGH` — A flaw was found in pulpcore. Azure Domain storage settings for sas_token, connection_string, and token_credential are not marked write-only in the Domain API serializer. A user with permission to vi…
-- **[CVE-2026-151629](https://nvd.nist.gov/vuln/detail/CVE-2026-151629)** `HIGH` — Uncontrolled search path element in the update command in AWS CLI v2 versions 2.36.0 through 2.39.0 on Windows might allow a local actor to execute arbitrary code with the privileges of the user runn…
-- **[CVE-2026-151630](https://nvd.nist.gov/vuln/detail/CVE-2026-151630)** `HIGH` — Improper preservation of permissions in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI before 14.6.0 might allow an authenticated remote user of a migrated application to perform the…
+- **[CVE-2026-154124](https://nvd.nist.gov/vuln/detail/CVE-2026-154124)** `HIGH` — A flaw was found in the Tempo Operator for Red Hat OpenShift distributed tracing. When the operator's Subscription is configured with the ROLEARN environment variable, a user with namespace-level edi…
 - **[CVE-2026-135892](https://nvd.nist.gov/vuln/detail/CVE-2026-135892)** `HIGH` — Missing authorization in M-Files Server before versions 26.12.18044.8, 26.8 LTS SR2, 26.2 LTS SR3, 25.8 LTS SR6 allows an authenticated vault user to obtain sensitive vault configuration data.
 - **[CVE-2026-122035](https://nvd.nist.gov/vuln/detail/CVE-2026-122035)** `HIGH` — Incorrect authorization in Kong Mesh on Kubernetes allows a user who can create a policy in one namespace to apply it to workloads in another namespace in the same zone without access to that namespa…
+- **[CVE-2026-154365](https://nvd.nist.gov/vuln/detail/CVE-2026-154365)** `HIGH` — Many Notes before 0.19.0 contains an improper authentication vulnerability in OAuthController::store() that links OAuth identities to existing accounts by matching only email addresses. Attackers con…
+- **[CVE-2026-149930](https://nvd.nist.gov/vuln/detail/CVE-2026-149930)** `HIGH` — Improper neutralization of special elements used in an OS command in the external alias argument handling in AWS CLI before 1.46.3 and 2.x before 2.39.2 on Windows might allow a context-dependent act…
+- **[CVE-2026-151297](https://nvd.nist.gov/vuln/detail/CVE-2026-151297)** `HIGH` — Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Wikimedia Foundation MediaWiki - Cargo Extension. This vulnerability is associated …
+- **[CVE-2026-152995](https://nvd.nist.gov/vuln/detail/CVE-2026-152995)** `HIGH` — Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an ex…
 
 ## Releases
 
-- **Argo CD** [`v3.6.7`](https://github.com/argoproj/argo-cd/releases/tag/v3.6.7)
-- **etcd** [`v3.7.5`](https://github.com/etcd-io/etcd/releases/tag/v3.7.5)
+- **Kubernetes** [`v1.38.0`](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0)
+- **Cilium** [`v1.20.6`](https://github.com/cilium/cilium/releases/tag/v1.20.6)
 
 ## News
 
+- [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) — _Kubernetes Blog_
 - [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/) — _Kubernetes Blog_
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) — _Kubernetes Blog_
-- [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) — _Kubernetes Blog_
-- [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/) — _AWS What's New_
-- [AWS Private CA now supports synchronous issuance and higher request rates](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/) — _AWS What's New_
-- [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/) — _AWS What's New_
-- [Accelerating research and scientific discovery in the agentic era](https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/) — _Google Cloud Blog_
-- [Advancing sovereign hyperscaler innovation in Germany](https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/) — _Google Cloud Blog_
+- [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/) — _AWS What's New_
+- [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/) — _AWS What's New_
+- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/) — _AWS What's New_
+- [Closing the loop from AI insights to action with one semantic model](https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/) — _Google Cloud Blog_
+- [Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI](https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2026-12-17](reports/2026-12-17.md)
 - [2026-12-16](reports/2026-12-16.md)
 - [2026-12-14](reports/2026-12-14.md)
 - [2026-12-13](reports/2026-12-13.md)
