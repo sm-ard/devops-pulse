@@ -6,17 +6,11 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-19
+## Latest — 2026-12-20
 
 ## Security (CVEs)
 
-- **[CVE-2026-154579](https://nvd.nist.gov/vuln/detail/CVE-2026-154579)** `HIGH` — A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation of the Multiclus…
-- **[CVE-2026-155240](https://nvd.nist.gov/vuln/detail/CVE-2026-155240)** `HIGH` — A flaw was found in the Node Feature Discovery (NFD) Operator. When the operator is installed through OLMv0 with role aggregation enabled, a user with admin or edit access to a single namespace can c…
-- **[CVE-2026-155660](https://nvd.nist.gov/vuln/detail/CVE-2026-155660)** `HIGH` — Robusta before 0.55.0 contains a missing authentication vulnerability that allows network-adjacent attackers to invoke playbook actions via the runner's POST /api/trigger endpoint. Attackers with net…
-- **[CVE-2026-81183](https://nvd.nist.gov/vuln/detail/CVE-2026-81183)** `HIGH` — OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 35a1c6d946fb9de6fa91e4c61666d871431abf48, in the CNOSP demo surfaced in osp-director-dev-tools, …
-- **[CVE-2026-81184](https://nvd.nist.gov/vuln/detail/CVE-2026-81184)** `HIGH` — OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e, the CNOSP demo in osp-director-dev-tools grants a perm…
-- **[CVE-2026-155687](https://nvd.nist.gov/vuln/detail/CVE-2026-155687)** `HIGH` — Improper link resolution before file access exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This might allow an actor who can add files to the artifact dire…
-- **[CVE-2026-155688](https://nvd.nist.gov/vuln/detail/CVE-2026-155688)** `HIGH` — Disclosure of version control metadata exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This might allow an authenticated remote user with read access to the…
+No notable CVEs today.
 
 ## Releases
 
@@ -37,6 +31,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-20](reports/2026-12-20.md)
 - [2026-12-19](reports/2026-12-19.md)
 - [2026-12-18](reports/2026-12-18.md)
 - [2026-12-17](reports/2026-12-17.md)
