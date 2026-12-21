@@ -6,11 +6,18 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-20
+## Latest — 2026-12-21
 
 ## Security (CVEs)
 
-No notable CVEs today.
+- **[CVE-2026-150035](https://nvd.nist.gov/vuln/detail/CVE-2026-150035)** `CRITICAL` — A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. …
+- **[CVE-2026-153059](https://nvd.nist.gov/vuln/detail/CVE-2026-153059)** `CRITICAL` — A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary…
+- **[CVE-2026-153060](https://nvd.nist.gov/vuln/detail/CVE-2026-153060)** `CRITICAL` — A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace. On man…
+- **[CVE-2026-153061](https://nvd.nist.gov/vuln/detail/CVE-2026-153061)** `HIGH` — Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting AzureClusterIdentity objects of type UserAssignedIdentityCredential: (1) spec.userAssignedIdentityCr…
+- **[CVE-2026-156117](https://nvd.nist.gov/vuln/detail/CVE-2026-156117)** `HIGH` — Snipe-IT development builds on the develop and master branches (including the snipe/snipe-it:latest Docker image) from commit 199143d before 8.8.1 copy all of a merged user's company memberships into…
+- **[CVE-2026-156301](https://nvd.nist.gov/vuln/detail/CVE-2026-156301)** `CRITICAL` — HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated netwo…
+- **[CVE-2026-156316](https://nvd.nist.gov/vuln/detail/CVE-2026-156316)** `CRITICAL` — Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privileg…
+- **[CVE-2026-156317](https://nvd.nist.gov/vuln/detail/CVE-2026-156317)** `CRITICAL` — Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call Cr…
 
 ## Releases
 
@@ -31,6 +38,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-21](reports/2026-12-21.md)
 - [2026-12-20](reports/2026-12-20.md)
 - [2026-12-19](reports/2026-12-19.md)
 - [2026-12-18](reports/2026-12-18.md)
