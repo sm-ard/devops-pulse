@@ -6,33 +6,31 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-23
+## Latest — 2026-12-24
 
 ## Security (CVEs)
 
-- **[CVE-2026-3122](https://nvd.nist.gov/vuln/detail/CVE-2026-3122)** `HIGH` — A flaw was found in odh-model-controller. This vulnerability allows a remote attacker to inject unexpected data into Kubernetes ConfigMaps. The `getModelData()` function, which fetches model metadata…
-- **[CVE-2026-3123](https://nvd.nist.gov/vuln/detail/CVE-2026-3123)** `HIGH` — A flaw was found in TrustyAI LMEvalJob. This vulnerability allows a user with standard edit permissions in any namespace to bypass security policies by creating an LMEvalJob that references a malicio…
-- **[CVE-2026-157278](https://nvd.nist.gov/vuln/detail/CVE-2026-157278)** `CRITICAL` — mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability in tools/docker/docker-compose.http.yml that sets MCP_API_KEY to a documented placeholder value. Unauthentic…
-- **[CVE-2026-158233](https://nvd.nist.gov/vuln/detail/CVE-2026-158233)** `HIGH` — Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without …
-- **[CVE-2026-158273](https://nvd.nist.gov/vuln/detail/CVE-2026-158273)** `HIGH` — serverless-aws-static-file-handler before 5.0.4 contains a path traversal vulnerability in StaticFileHandler.get() that joins request paths onto clientFilesPath without containment checks. Unauthenti…
-- **[CVE-2026-156462](https://nvd.nist.gov/vuln/detail/CVE-2026-156462)** `HIGH` — Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller.
+- **[CVE-2026-19235](https://nvd.nist.gov/vuln/detail/CVE-2026-19235)** `CRITICAL` — Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection.
 
-
-
-Any workload that can reach the webhook over the cluster network can use this to run arbitrary code …
+This issue affects Kargo CRM: from 0…
+- **[CVE-2026-158813](https://nvd.nist.gov/vuln/detail/CVE-2026-158813)** `CRITICAL` — Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration k…
+- **[CVE-2026-155829](https://nvd.nist.gov/vuln/detail/CVE-2026-155829)** `HIGH` — homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability in the /ws/lifetime WebSocket endpoint, which exists for the local-mode auto-stop feature but is also mapped in hosted m…
+- **[CVE-2026-158229](https://nvd.nist.gov/vuln/detail/CVE-2026-158229)** `HIGH` — Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) vers…
+- **[CVE-2026-159134](https://nvd.nist.gov/vuln/detail/CVE-2026-159134)** `HIGH` — pdf-reader through 2.17.0 contains an inefficient algorithmic complexity vulnerability in text extraction that allows attackers to exhaust CPU by supplying nested form XObjects. Attackers can craft a…
+- **[CVE-2026-159204](https://nvd.nist.gov/vuln/detail/CVE-2026-159204)** `HIGH` — n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, w…
 
 ## Releases
 
-- **containerd** [`v2.4.4`](https://github.com/containerd/containerd/releases/tag/v2.4.4)
+No notable releases today.
 
 ## News
 
+- [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) — _Kubernetes Blog_
 - [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) — _Kubernetes Blog_
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/) — _Kubernetes Blog_
-- [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) — _Kubernetes Blog_
-- [AWS Account Management now supports self-service account reopening](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/) — _AWS What's New_
-- [Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/) — _AWS What's New_
-- [Amazon Cognito now supports shared managed login branding](https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/) — _AWS What's New_
+- [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/) — _AWS What's New_
+- [Upgrade Bring Your Own License (BYOL) WorkSpaces in place](https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/) — _AWS What's New_
+- [New AWS experience now places builders in four additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/) — _AWS What's New_
 - [What’s new in AI infrastructure and orchestration in December](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/) — _Google Cloud Blog_
 - [Cloud CISO Perspectives: 3 cloud security lessons from 2026](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/) — _Google Cloud Blog_
 
@@ -40,6 +38,7 @@ Any workload that can reach the webhook over the cluster network can use this to
 
 ## Archive
 
+- [2026-12-24](reports/2026-12-24.md)
 - [2026-12-23](reports/2026-12-23.md)
 - [2026-12-22](reports/2026-12-22.md)
 - [2026-12-21](reports/2026-12-21.md)
