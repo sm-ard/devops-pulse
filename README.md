@@ -6,13 +6,11 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-26
+## Latest — 2026-12-27
 
 ## Security (CVEs)
 
-- **[CVE-2026-160024](https://nvd.nist.gov/vuln/detail/CVE-2026-160024)** `HIGH` — Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws rou…
-- **[CVE-2026-160085](https://nvd.nist.gov/vuln/detail/CVE-2026-160085)** `HIGH` — Portainer 2.18.4 before 2.45.5 and 3.0.0 before 3.2.0 contains a missing authorization vulnerability in the container recreate handler that skips container resource control checks. Authenticated non-…
-- **[CVE-2026-160091](https://nvd.nist.gov/vuln/detail/CVE-2026-160091)** `HIGH` — DailyTxT before 2.7.3 contains an uncontrolled memory allocation vulnerability in the ImportData() handler that allows authenticated users to crash the backend via unbounded Argon2 parameters. Attack…
+- **[CVE-2026-160226](https://nvd.nist.gov/vuln/detail/CVE-2026-160226)** `HIGH` — pyOpenRiverCam through 0.9.10 contains an eval injection vulnerability in the ORCBase xarray accessor in pyorc/api/orcbase.py that passes the camera_shape dataset attribute to eval() with full builti…
 
 ## Releases
 
@@ -33,6 +31,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-27](reports/2026-12-27.md)
 - [2026-12-26](reports/2026-12-26.md)
 - [2026-12-25](reports/2026-12-25.md)
 - [2026-12-24](reports/2026-12-24.md)
