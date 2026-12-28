@@ -6,11 +6,15 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-27
+## Latest — 2026-12-28
 
 ## Security (CVEs)
 
-- **[CVE-2026-160226](https://nvd.nist.gov/vuln/detail/CVE-2026-160226)** `HIGH` — pyOpenRiverCam through 0.9.10 contains an eval injection vulnerability in the ORCBase xarray accessor in pyorc/api/orcbase.py that passes the camera_shape dataset attribute to eval() with full builti…
+- **[CVE-2026-160308](https://nvd.nist.gov/vuln/detail/CVE-2026-160308)** `HIGH` — A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing autho…
+- **[CVE-2026-145734](https://nvd.nist.gov/vuln/detail/CVE-2026-145734)** `HIGH` — In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending …
+- **[CVE-2026-160651](https://nvd.nist.gov/vuln/detail/CVE-2026-160651)** `CRITICAL` — sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Un…
+- **[CVE-2026-160654](https://nvd.nist.gov/vuln/detail/CVE-2026-160654)** `HIGH` — Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using …
+- **[CVE-2026-160662](https://nvd.nist.gov/vuln/detail/CVE-2026-160662)** `HIGH` — Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. A…
 
 ## Releases
 
@@ -31,6 +35,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-28](reports/2026-12-28.md)
 - [2026-12-27](reports/2026-12-27.md)
 - [2026-12-26](reports/2026-12-26.md)
 - [2026-12-25](reports/2026-12-25.md)
