@@ -6,12 +6,17 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-29
+## Latest — 2026-12-30
 
 ## Security (CVEs)
 
-- **[CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)** `CRITICAL` — The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrus…
-- **[CVE-2026-161548](https://nvd.nist.gov/vuln/detail/CVE-2026-161548)** `CRITICAL` — REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overridden. Code in a …
+- **[CVE-2026-160791](https://nvd.nist.gov/vuln/detail/CVE-2026-160791)** `HIGH` — Gemmy Orchestra of Lights Indoor WiFi Hub firmware OOL_v5.6.3 contains a stack-based buffer overflow in the handler for the AWS IoT MQTT topic $aws/things/<MAC>/cmd/app, where a cmd value of 3 causes…
+- **[CVE-2026-160795](https://nvd.nist.gov/vuln/detail/CVE-2026-160795)** `HIGH` — SOPE through 5.12.14, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read ar…
+- **[CVE-2026-162061](https://nvd.nist.gov/vuln/detail/CVE-2026-162061)** `HIGH` — S3Proxy 4.2.0 before 4.4.0 contains an uncontrolled resource allocation vulnerability in ChunkedInputStream that allows unauthenticated attackers to exhaust memory by sending unbounded aws-chunked tr…
+- **[CVE-2026-162155](https://nvd.nist.gov/vuln/detail/CVE-2026-162155)** `HIGH` — BentoML 1.4.31 and 1.4.36 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template, which renders image.build_include entries without newline filtering. Att…
+- **[CVE-2026-162157](https://nvd.nist.gov/vuln/detail/CVE-2026-162157)** `HIGH` — BentoML 1.4.31 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template that renders build-stage env names without newline normalization. Attackers can dist…
+- **[CVE-2026-162158](https://nvd.nist.gov/vuln/detail/CVE-2026-162158)** `HIGH` — BentoML 1.3.10 through 1.4.40 contains an OS command injection vulnerability that allows attackers to execute commands by supplying an unvalidated python_version rendered unquoted in the base_v2.j2 D…
+- **[CVE-2026-162461](https://nvd.nist.gov/vuln/detail/CVE-2026-162461)** `HIGH` — Pangolin 1.10.0 before 1.29.0 contains an uncontrolled resource allocation vulnerability in setNestedProperty() that allows authenticated users to exhaust server resources via unbounded array indexes…
 
 ## Releases
 
@@ -19,12 +24,12 @@ No notable releases today.
 
 ## News
 
+- [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/) — _Kubernetes Blog_
 - [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) — _Kubernetes Blog_
 - [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) — _Kubernetes Blog_
-- [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/) — _Kubernetes Blog_
-- [AWS IoT Core now supports P-384 server certificates for custom domains](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/) — _AWS What's New_
-- [AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/) — _AWS What's New_
-- [Amazon EC2 M8a instances now available in the Europe (London) Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/) — _AWS What's New_
+- [Amazon EC2 supports Organizations and OUs in Allowed AMIs](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/) — _AWS What's New_
+- [Amazon Connect Customer now lets you disable after contact work for individual agents](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/) — _AWS What's New_
+- [Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/) — _AWS What's New_
 - [Celebrating our Google Intelligent Endpoints Champions and Partners](https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/) — _Google Cloud Blog_
 - [What’s new in AI infrastructure and orchestration in December](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/) — _Google Cloud Blog_
 
@@ -32,6 +37,7 @@ No notable releases today.
 
 ## Archive
 
+- [2026-12-30](reports/2026-12-30.md)
 - [2026-12-29](reports/2026-12-29.md)
 - [2026-12-28](reports/2026-12-28.md)
 - [2026-12-27](reports/2026-12-27.md)
