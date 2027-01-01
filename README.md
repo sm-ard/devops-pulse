@@ -6,15 +6,13 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2026-12-31
+## Latest — 2027-01-01
 
 ## Security (CVEs)
 
-- **[CVE-2026-162492](https://nvd.nist.gov/vuln/detail/CVE-2026-162492)** `HIGH` — Jpom before 2.11.17 contains an incorrect authorization vulnerability that allows authenticated users with script EDIT permission to execute server scripts without EXECUTE permission. Attackers can s…
-- **[CVE-2026-162572](https://nvd.nist.gov/vuln/detail/CVE-2026-162572)** `HIGH` — Relay before 0.7.7 and 0.8.0 before 0.8.8 contains a path traversal vulnerability in SharedFolder._assertNamespacing() that allows malicious collaborators to write files outside shared folders. Attac…
-- **[CVE-2026-162876](https://nvd.nist.gov/vuln/detail/CVE-2026-162876)** `HIGH` — CleanWallet in HoosatNetwork htn-stratum-bridge 1.0.0 before 1.8.1 truncates an over-long miner address at a fixed byte offset, which can split a multi-byte UTF-8 character. The invalid string is use…
-- **[CVE-2026-162908](https://nvd.nist.gov/vuln/detail/CVE-2026-162908)** `HIGH` — Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI …
-- **[CVE-2026-162918](https://nvd.nist.gov/vuln/detail/CVE-2026-162918)** `CRITICAL` — OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authori…
+- **[CVE-2026-163632](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)** `HIGH` — nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx_stream_upsync_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attac…
+- **[CVE-2026-163652](https://nvd.nist.gov/vuln/detail/CVE-2026-163652)** `HIGH` — jiuwenswarm through 0.2.11 contains an improper certificate validation vulnerability in jiuwenbox/docker/Dockerfile that disables TLS verification and RPM signature checks by setting sslverify=false,…
+- **[CVE-2026-163769](https://nvd.nist.gov/vuln/detail/CVE-2026-163769)** `HIGH` — Scrapy before 2.20.0 contains a server-side request forgery vulnerability that allows attackers controlling a crawled website to trigger non-HTTP requests via SitemapSpider._parse_sitemap() and LinkE…
 
 ## Releases
 
@@ -22,19 +20,20 @@ No notable releases today.
 
 ## News
 
+- [Kubernetes v1.38: Reporting Node Drain Progress](https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/) — _Kubernetes Blog_
 - [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/) — _Kubernetes Blog_
 - [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) — _Kubernetes Blog_
-- [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) — _Kubernetes Blog_
+- [Amazon Connect Customer now supports proficiency levels from 0 to 10](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/) — _AWS What's New_
+- [Kimi K3.2 Flash now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/) — _AWS What's New_
 - [Amazon EC2 supports Organizations and OUs in Allowed AMIs](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/) — _AWS What's New_
-- [Amazon Connect Customer now lets you disable after contact work for individual agents](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/) — _AWS What's New_
-- [Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal](https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/) — _AWS What's New_
 - [Celebrating our Google Intelligent Endpoints Champions and Partners](https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/) — _Google Cloud Blog_
-- [What’s new in AI infrastructure and orchestration in December](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/) — _Google Cloud Blog_
+- [Cloud CISO Perspectives: 3 cloud security lessons from 2026](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2027-01-01](reports/2027-01-01.md)
 - [2026-12-31](reports/2026-12-31.md)
 - [2026-12-30](reports/2026-12-30.md)
 - [2026-12-29](reports/2026-12-29.md)
