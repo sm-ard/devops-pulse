@@ -6,13 +6,11 @@ Daily, automated digest of real DevOps signal — new high/critical CVEs, cloud-
 
 ---
 
-## Latest — 2027-01-01
+## Latest — 2027-01-02
 
 ## Security (CVEs)
 
-- **[CVE-2026-163632](https://nvd.nist.gov/vuln/detail/CVE-2026-163632)** `HIGH` — nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx_stream_upsync_module.c caused by unchecked lengths when copying Consul or etcd reply data. Attac…
-- **[CVE-2026-163652](https://nvd.nist.gov/vuln/detail/CVE-2026-163652)** `HIGH` — jiuwenswarm through 0.2.11 contains an improper certificate validation vulnerability in jiuwenbox/docker/Dockerfile that disables TLS verification and RPM signature checks by setting sslverify=false,…
-- **[CVE-2026-163769](https://nvd.nist.gov/vuln/detail/CVE-2026-163769)** `HIGH` — Scrapy before 2.20.0 contains a server-side request forgery vulnerability that allows attackers controlling a crawled website to trigger non-HTTP requests via SitemapSpider._parse_sitemap() and LinkE…
+- **[CVE-2027-26777](https://nvd.nist.gov/vuln/detail/CVE-2027-26777)** `HIGH` — Phase Console before 2.88.0 contains an incorrect authorization vulnerability that allows authenticated Developer role members to read decrypted integration credentials through the savedCredentials G…
 
 ## Releases
 
@@ -27,12 +25,13 @@ No notable releases today.
 - [Kimi K3.2 Flash now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/) — _AWS What's New_
 - [Amazon EC2 supports Organizations and OUs in Allowed AMIs](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/) — _AWS What's New_
 - [Celebrating our Google Intelligent Endpoints Champions and Partners](https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/) — _Google Cloud Blog_
-- [Cloud CISO Perspectives: 3 cloud security lessons from 2026](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/) — _Google Cloud Blog_
+- [What’s new in AI infrastructure and orchestration in December](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/) — _Google Cloud Blog_
 
 ---
 
 ## Archive
 
+- [2027-01-02](reports/2027-01-02.md)
 - [2027-01-01](reports/2027-01-01.md)
 - [2026-12-31](reports/2026-12-31.md)
 - [2026-12-30](reports/2026-12-30.md)
